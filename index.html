@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>TETROKORU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>💠 TETROKORU 💠</h1>
+  <div id="info">
+    <p>Puan: <span id="score">1000</span></p>
+    <p>🧱 Seçilen Blok: <span id="block-info">Yok</span></p>
+    <button onclick="startGame()">Oyunu Başlat</button>
+    <button onclick="flowWater()">Suyu Akıt</button>
+    <button onclick="buyAntikor()">Antikor Satın Al (100 puan)</button>
+    <button onclick="togglePathDrawing()">Yol Çizmeyi Aç/Kapat</button>
+  </div>
+  <canvas id="gameCanvas" width="800" height="800"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
